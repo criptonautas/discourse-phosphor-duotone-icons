@@ -76,8 +76,8 @@ function initIcons(api) {
   api.replaceIcon("d-liked", "ph-dt-heart");
   api.replaceIcon("d-muted", "ph-dt-bell-slash");
   api.replaceIcon("d-regular", "ph-dt-bell");
-  api.replaceIcon("d-post-share", "ph-dt-link-simple");
-  api.replaceIcon("d-topic-share", "ph-dt-link-simple");
+  api.replaceIcon("d-post-share", "ph-dt-export");
+  api.replaceIcon("d-topic-share", "ph-dt-export");
   api.replaceIcon("d-tracking", "ph-dt-bell");
   api.replaceIcon("d-unliked", "ph-dt-heart");
   api.replaceIcon("d-watching-first", "ph-dt-bell");
