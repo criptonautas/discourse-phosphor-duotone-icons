@@ -12,6 +12,8 @@ Admin → Personalizar → Temas → Componentes → Instalar → Desde un repos
 
 Los iconos se referencian por nombre con el prefijo `ph-dt-` (por ejemplo `ph-dt-anchor`). La lista permitida está en `about.json` (`modifiers.svg_icons`) y el sprite en `assets/icons-sprite.svg`.
 
+Una vez instalado, el componente reemplaza los iconos de Font Awesome del núcleo de Discourse por sus equivalentes duotone de Phosphor (`javascripts/discourse/initializers/phosphor-duotone-icons.js`). Los glifos de Phosphor tienen más margen interno que los de Font Awesome, así que `common/common.scss` escala todos los iconos `ph-dt-` para igualar el tamaño óptico de los iconos y el texto que los rodean.
+
 ## Licencia
 
 MIT (upstream: Civilized Discourse Construction Kit, Inc.). Modificaciones © 2026 Criptonautas. Consulta [LICENSE](LICENSE). Los iconos de Phosphor son MIT, de Helena Zhang y Tobias Fried; consulta [LICENSE_PHOSPHOR](LICENSE_PHOSPHOR).
