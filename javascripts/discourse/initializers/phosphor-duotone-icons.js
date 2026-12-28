@@ -384,7 +384,7 @@ function initIcons(api) {
   api.replaceIcon("fab-markdown", "ph-dt-markdown-logo");
   api.replaceIcon("fab-patreon", "ph-dt-patreon-logo");
   api.replaceIcon("fab-threads", "ph-dt-threads-logo");
-  api.replaceIcon("fab-x-twitter", "ph-dt-x-logo");
+  api.replaceIcon("fab-x-twitter", "ph-dt-twitter-logo");
   api.replaceIcon("far-chart-bar", "ph-dt-chart-bar");
   api.replaceIcon("far-circle-dot", "ph-dt-radio-button");
   api.replaceIcon("far-face-frown", "ph-dt-smiley-sad");
